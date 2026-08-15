@@ -1,0 +1,9 @@
+KPI,Target,Baseline,Current,Owner,Frequency,Notes
+Production volume (kg/month),5000,0,0,Matthew,Monthly,Volume of finished briquettes ready for sale
+Yield (%),85,0,0,Matthew,Monthly,Output mass / input dry biomass
+Moisture content (%),<12,NA,NA,John,Per Batch,Target <12% for stable quality
+Defect rate (%),<2,NA,NA,John,Weekly,Percent of non-conforming bags
+On-time shipments (%),95,0,0,Joseph,Monthly,Shipments delivered on agreed date
+Number of buyers engaged,10,0,0,Joseph,Monthly,Qualified leads/contacted buyers
+Export inquiries,3,0,0,Joseph,Monthly,Inbound/export buyer leads
+Lab test pass rate (%),100,NA,NA,John,Per Batch,Pass defined by QA specs
